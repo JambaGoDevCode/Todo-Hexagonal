@@ -1,0 +1,46 @@
+[24:31:12.910] [INFO] [36mInitializing Storybook[39m
+[24:31:13.812] [DEBUG] Getting package.json info for /Users/jamba/Desktop/todoApp/AngularAndAPI/client/package.json...
+[24:31:13.816] [DEBUG] Getting CLI versions from NPM for storybook...
+[24:31:13.818] [DEBUG] Executing command: npm info storybook version
+[24:31:16.979] [INFO] Adding Storybook version 10.3.4 to your project
+[24:31:16.992] [DEBUG] Project type detected: angular
+[24:31:16.993] [DEBUG] Using cached package.json for /Users/jamba/Desktop/todoApp/AngularAndAPI/client/package.json...
+[24:31:17.001] [INFO] Framework detected: angular
+[24:31:17.003] [DEBUG] Getting installed version for vitest...
+[24:31:17.004] [DEBUG] Executing command: npm ls --json --depth=99 2>/dev/null
+[24:31:19.189] [DEBUG] Executing command: npm ls --json --depth=0 2>/dev/null
+[24:31:20.893] [DEBUG] Error finding installations for vitest: ExecaError: Command failed with exit code 1: npm ls --json '--depth=0' '2>/dev/null'
+
+{
+  "version": "1.0.0",
+  "name": "client"
+}
+[24:31:20.894] [DEBUG] No installations found for vitest
+[24:31:20.894] [DEBUG] Getting installed version for msw...
+[24:31:20.894] [DEBUG] Executing command: npm ls --json --depth=99 2>/dev/null
+[24:31:22.868] [DEBUG] Executing command: npm ls --json --depth=0 2>/dev/null
+[24:31:24.680] [DEBUG] Error finding installations for msw: ExecaError: Command failed with exit code 1: npm ls --json '--depth=0' '2>/dev/null'
+
+{
+  "version": "1.0.0",
+  "name": "client"
+}
+[24:31:24.680] [DEBUG] No installations found for msw
+[24:31:32.278] [PROMPT] New to Storybook? {"choice":true}
+[24:31:32.279] [INFO] Storybook collects completely anonymous usage telemetry. We use it to shape Storybook's roadmap and prioritize features. You can learn more, including how to opt out, at https://storybook.js.org/telemetry
+[24:31:33.334] [ERROR] [38;2;241;97;97mSB_CLI_INIT_0002 (MissingAngularJsonError): An angular.json file was not found in the current working directory: ./angular.json
+Storybook needs it to work properly, so please rerun the command at the root of your project, where the angular.json file is located.
+
+More info: https://storybook.js.org/docs/faq#error-no-angularjson-file-found?ref=error
+[39m
+    at new AngularJSON (file:///Users/jamba/.npm/_npx/aed33698b3a43253/node_modules/storybook/dist/_node-chunks/chunk-X3N3W66Q.js:5528:13)
+    at Object.configure (file:///Users/jamba/.npm/_npx/aed33698b3a43253/node_modules/create-storybook/dist/_node-chunks/chunk-N3IHY4TZ.js:2327:23)
+    at GeneratorExecutionCommand.executeProjectGenerator (file:///Users/jamba/.npm/_npx/aed33698b3a43253/node_modules/create-storybook/dist/_node-chunks/chunk-N3IHY4TZ.js:1339:80)
+    at GeneratorExecutionCommand.execute (file:///Users/jamba/.npm/_npx/aed33698b3a43253/node_modules/create-storybook/dist/_node-chunks/chunk-N3IHY4TZ.js:1388:38)
+    at executeGeneratorExecution (file:///Users/jamba/.npm/_npx/aed33698b3a43253/node_modules/create-storybook/dist/_node-chunks/chunk-N3IHY4TZ.js:1405:74)
+    at doInitiate (file:///Users/jamba/.npm/_npx/aed33698b3a43253/node_modules/create-storybook/dist/_node-chunks/chunk-N3IHY4TZ.js:2886:74)
+    at async file:///Users/jamba/.npm/_npx/aed33698b3a43253/node_modules/create-storybook/dist/_node-chunks/chunk-N3IHY4TZ.js:2928:20
+    at async withTelemetry (file:///Users/jamba/.npm/_npx/aed33698b3a43253/node_modules/storybook/dist/_node-chunks/chunk-HUYNFPPD.js:225:12)
+    at async initiate (file:///Users/jamba/.npm/_npx/aed33698b3a43253/node_modules/create-storybook/dist/_node-chunks/chunk-N3IHY4TZ.js:2921:24)
+    at async _Command.<anonymous> (file:///Users/jamba/.npm/_npx/aed33698b3a43253/node_modules/create-storybook/dist/_node-chunks/run-3R3JP5GF.js:2684:144)
+[24:31:43.669] [PROMPT] Would you like to send anonymous crash reports to improve Storybook and fix bugs faster? {"choice":true}

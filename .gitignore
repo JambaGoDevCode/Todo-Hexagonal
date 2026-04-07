@@ -1,0 +1,17 @@
+**/node_modules/    # Dependency folder
+# Ignore OS-specific files
+.DS_Store          # macOS
+Thumbs.db          # Windows
+
+# Ignore IDE/Editor settings
+.vscode/           # Visual Studio Code
+.idea/             # IntelliJ/WebStorm
+*.swp              # Vim swap files
+
+# Ignore sensitive info
+.env               # Environment variables
+dist/              # Production build output
+npm-debug.log*     # Log files
+.env               # Secret keys
+
+./**/dist/**              # Build output
